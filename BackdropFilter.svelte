@@ -178,7 +178,7 @@
     bind:this={canvasRef}
     width={window.innerWidth}
     height={window.innerHeight}
-  />
+  ></canvas>
 </div>
 
 <style>
